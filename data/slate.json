@@ -1,21 +1,8 @@
 {
  "v": 1,
- "asof": "2026-11-27T07:51:20-08:00",
- "date": "2026-11-27",
- "picks": [
-  {
-   "type": "ml",
-   "d": "2026-11-27",
-   "sp": "NFL",
-   "away": "Broncos",
-   "home": "Steelers",
-   "pick": "Broncos",
-   "p": 0.674,
-   "od": -237,
-   "why": "Broncos -237 / Steelers +194, spread Broncos -4.5, total 37 (Fox Sports odds page, Nov 27; book not named, not verified as DraftKings). p is the no-vig market probability, so no model edge is claimed. Injuries: Steelers LB Highsmith, G Dunker, WR Skowronek out; Broncos DE Jones, TE Lohner, S Rapp out. Kickoff time conflicts across sources (12:00 PM PT per Covers, 8:00 PM per Fox), unverified.",
-   "when": "Fri Nov 27 (time unverified)"
-  }
- ],
+ "asof": "2026-11-28T07:50:49-08:00",
+ "date": "2026-11-28",
+ "picks": [],
  "totals": [],
  "props": [],
  "nba": {
@@ -52,23 +39,18 @@
    "Nuggets": {"m": 8, "n": 16}
   },
   "games": [
-   {"d": "2026-11-27", "a": "Heat", "h": "Knicks", "when": "Fri 4:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Nets", "h": "Raptors", "when": "Fri 4:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Bucks", "h": "Pistons", "when": "Fri 4:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "76ers", "h": "Pacers", "when": "Fri 4:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Hawks", "h": "Celtics", "when": "Fri 5:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Grizzlies", "h": "Timberwolves", "when": "Fri 5:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Mavericks", "h": "Suns", "when": "Fri 6:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Nuggets", "h": "Jazz", "when": "Fri 6:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Warriors", "h": "Trail Blazers", "when": "Fri 6:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Lakers", "h": "Spurs", "when": "Fri 6:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-27", "a": "Pelicans", "h": "Clippers", "when": "Fri 6:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false}
+   {"d": "2026-11-28", "a": "Magic", "h": "Wizards", "when": "Sat 2:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
+   {"d": "2026-11-28", "a": "Nets", "h": "Hornets", "when": "Sat 3:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": true},
+   {"d": "2026-11-28", "a": "Pacers", "h": "Bulls", "when": "Sat 5:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": true},
+   {"d": "2026-11-28", "a": "Thunder", "h": "Bucks", "when": "Sat 5:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": true, "b2bA": false},
+   {"d": "2026-11-28", "a": "76ers", "h": "Rockets", "when": "Sat 5:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": true}
   ]
  },
  "news": [
-  "Black Friday: 11 NBA games (NBA Cup), 15 NHL games, one NFL game (Broncos at Steelers) and no college football found. NBA and NHL games are listed with no prices.",
-  "Data limits this run: sports data tool unavailable. No NHL or NBA odds, NHL standings, or NBA injury reports were retrievable, so no NHL picks and NBA games carry zero injury adjustments (no back-to-backs, since neither league played Thu Nov 26). Home/away for NBA is inferred from listing order.",
-  "Thanksgiving: Bears 39, Lions 35 (final). Eagles-Cowboys (Dallas led 28-10 at half) and Chiefs-Bills finals were not confirmed.",
-  "NHL starters (unconfirmed except Stolarz TOR and Brossoit ANA): BOS Swayman, NSH Saros, NJD Hellebuyck, DAL Oettinger, TBL Vasilevskiy, WSH Thompson, MIN Wallstedt, SJS Askarov, EDM Levi."
+  "Saturday Nov 28: no picks. Sports data tool unavailable and no NFL, NHL, NBA or college football prices were retrievable, so no edge can be claimed. Picks are model output, not guarantees.",
+  "NBA (5 games, tip times from CBS Sports): Magic at Wizards 2:00 PM PT, Nets at Hornets 3:00, Pacers at Bulls 5:00, Thunder at Bucks 5:00, 76ers at Rockets 5:30. Back-to-backs: Nets, Pacers, 76ers (away) and Bucks (home). No injury adjustments (no injury reports found). Season margins not updated: Friday Nov 27 scores found on one page had inconsistent date labels, so they were not used.",
+  "NHL (13 games, Daily Faceoff): Canadiens at Golden Knights 1:00 PM PT; Lightning at Panthers 3:00; 4:00 PM PT: Predators at Red Wings, Flames at Rangers, Capitals at Blues, Senators at Hurricanes, Jets at Devils, Maple Leafs at Penguins; Islanders at Flyers 4:30; Mammoth at Stars 5:00; Sharks at Avalanche 6:00; Ducks at Kings 6:00; Oilers at Kraken 7:00. No odds found.",
+  "NHL starters confirmed: Dobes MTL, Hellebuyck NJD, Bobrovsky TOR, Sorokin NYI, Dostal ANA. Unconfirmed: Hill VGK, Vasilevskiy TBL, Markstrom FLA, Saros NSH, Tarasov DET, Cooley CGY, Garand NYR, Thompson WSH, Hofer STL, Ullmark OTT, Kochetkov CAR, Skinner WPG, Murashov PIT, Vladar PHI, Vejmelka UTA, Oettinger DAL, Askarov SJS, Blackwood COL, Kuemper LAK, Jarry EDM, Daccord SEA.",
+  "NFL: Broncos at Steelers (Fri) and Eagles at Cowboys (Thu) finals not confirmed. Reported: Bills 13, Chiefs 10 (one source). College football slate for Nov 28 not retrievable (ESPN blocks automated fetches)."
  ]
 }
