@@ -1,7 +1,7 @@
 {
  "v": 1,
- "asof": "2026-11-28T07:50:49-08:00",
- "date": "2026-11-28",
+ "asof": "2026-11-29T07:50:52-08:00",
+ "date": "2026-11-29",
  "picks": [],
  "totals": [],
  "props": [],
@@ -38,19 +38,12 @@
    "Cavaliers": {"m": 7, "n": 19},
    "Nuggets": {"m": 8, "n": 16}
   },
-  "games": [
-   {"d": "2026-11-28", "a": "Magic", "h": "Wizards", "when": "Sat 2:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": false},
-   {"d": "2026-11-28", "a": "Nets", "h": "Hornets", "when": "Sat 3:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": true},
-   {"d": "2026-11-28", "a": "Pacers", "h": "Bulls", "when": "Sat 5:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": true},
-   {"d": "2026-11-28", "a": "Thunder", "h": "Bucks", "when": "Sat 5:00 PM PT", "adjH": 0, "adjA": 0, "b2bH": true, "b2bA": false},
-   {"d": "2026-11-28", "a": "76ers", "h": "Rockets", "when": "Sat 5:30 PM PT", "adjH": 0, "adjA": 0, "b2bH": false, "b2bA": true}
-  ]
+  "games": []
  },
  "news": [
-  "Saturday Nov 28: no picks. Sports data tool unavailable and no NFL, NHL, NBA or college football prices were retrievable, so no edge can be claimed. Picks are model output, not guarantees.",
-  "NBA (5 games, tip times from CBS Sports): Magic at Wizards 2:00 PM PT, Nets at Hornets 3:00, Pacers at Bulls 5:00, Thunder at Bucks 5:00, 76ers at Rockets 5:30. Back-to-backs: Nets, Pacers, 76ers (away) and Bucks (home). No injury adjustments (no injury reports found). Season margins not updated: Friday Nov 27 scores found on one page had inconsistent date labels, so they were not used.",
-  "NHL (13 games, Daily Faceoff): Canadiens at Golden Knights 1:00 PM PT; Lightning at Panthers 3:00; 4:00 PM PT: Predators at Red Wings, Flames at Rangers, Capitals at Blues, Senators at Hurricanes, Jets at Devils, Maple Leafs at Penguins; Islanders at Flyers 4:30; Mammoth at Stars 5:00; Sharks at Avalanche 6:00; Ducks at Kings 6:00; Oilers at Kraken 7:00. No odds found.",
-  "NHL starters confirmed: Dobes MTL, Hellebuyck NJD, Bobrovsky TOR, Sorokin NYI, Dostal ANA. Unconfirmed: Hill VGK, Vasilevskiy TBL, Markstrom FLA, Saros NSH, Tarasov DET, Cooley CGY, Garand NYR, Thompson WSH, Hofer STL, Ullmark OTT, Kochetkov CAR, Skinner WPG, Murashov PIT, Vladar PHI, Vejmelka UTA, Oettinger DAL, Askarov SJS, Blackwood COL, Kuemper LAK, Jarry EDM, Daccord SEA.",
-  "NFL: Broncos at Steelers (Fri) and Eagles at Cowboys (Thu) finals not confirmed. Reported: Bills 13, Chiefs 10 (one source). College football slate for Nov 28 not retrievable (ESPN blocks automated fetches)."
+  "Sunday Nov 29: no picks. The sports data tool was unavailable and no real DraftKings prices or injury reports were retrievable, so no edge over the market can be claimed. Picks are model output, not guarantees.",
+  "NFL Week 12 (Covers, consensus lines, not DraftKings prices): Raiders at Browns SNF 5:20 PM PT, Browns -5.5, total 38.5. Other lines listed without kickoff times: Bengals -9.5 vs Saints, Giants -4.5 vs Colts, Jets -6.5 vs Dolphins, Vikings -6.5 vs Falcons, Jaguars -13.5 vs Titans, Texans -6.5 vs Ravens, Patriots -3.5 vs Chargers, Commanders -6.5 vs Cardinals, Seahawks -1.5 vs 49ers. Monday: Panthers at Buccaneers, Bucs -3.5, total 43.5.",
+  "NHL: partial slate only. Wild at Blackhawks 11:00 AM PT (Wallstedt, Knight unconfirmed); Canucks at Bruins 2:00 PM PT (DiPietro confirmed for Boston, Lankinen unconfirmed for Vancouver). Other games and odds not found.",
+  "NBA: today's schedule and Nov 27-28 final scores could not be retrieved, so the NBA board and season margins are left unchanged. No NBA games listed."
  ]
 }
