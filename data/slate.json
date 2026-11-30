@@ -1,8 +1,42 @@
 {
  "v": 1,
- "asof": "2026-11-29T07:50:52-08:00",
- "date": "2026-11-29",
- "picks": [],
+ "asof": "2026-11-30T07:51:24-08:00",
+ "date": "2026-11-30",
+ "picks": [
+  {
+   "type": "ml",
+   "d": "2026-11-30",
+   "sp": "NHL",
+   "away": "Hurricanes",
+   "home": "Rangers",
+   "pick": "Hurricanes",
+   "p": 0.61,
+   "why": "Carolina is +48 goal differential in 26 games (best in this group) against New York at +2 in 26. Goalies unconfirmed: Kochetkov for CAR, Korpisalo for NYR. No DraftKings price found, so no od; the app assumes a price. Model output from standings goal differential per game (shrunk), not a verified edge.",
+   "when": "Mon 4:00 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-11-30",
+   "sp": "NHL",
+   "away": "Blackhawks",
+   "home": "Jets",
+   "pick": "Jets",
+   "p": 0.62,
+   "why": "Chicago is -29 goal differential in 26 games; Winnipeg is -2 in 28 and at home. Goalies unconfirmed: Skinner for WPG, Commesso for CHI. Likely a short price, so little or no edge. No DraftKings price found, so no od; the app assumes a price. Model output from standings goal differential per game (shrunk), not a verified edge.",
+   "when": "Mon 4:30 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-11-30",
+   "sp": "NFL",
+   "away": "Panthers",
+   "home": "Buccaneers",
+   "pick": "Buccaneers",
+   "p": 0.58,
+   "why": "Market-only row: Tampa Bay -3, total 43.5 (DraftKings via ESPN, no moneyline listed), about 58% to win. No model edge claimed.",
+   "when": "Mon 5:15 PM PT"
+  }
+ ],
  "totals": [],
  "props": [],
  "nba": {
@@ -41,9 +75,9 @@
   "games": []
  },
  "news": [
-  "Sunday Nov 29: no picks. The sports data tool was unavailable and no real DraftKings prices or injury reports were retrievable, so no edge over the market can be claimed. Picks are model output, not guarantees.",
-  "NFL Week 12 (Covers, consensus lines, not DraftKings prices): Raiders at Browns SNF 5:20 PM PT, Browns -5.5, total 38.5. Other lines listed without kickoff times: Bengals -9.5 vs Saints, Giants -4.5 vs Colts, Jets -6.5 vs Dolphins, Vikings -6.5 vs Falcons, Jaguars -13.5 vs Titans, Texans -6.5 vs Ravens, Patriots -3.5 vs Chargers, Commanders -6.5 vs Cardinals, Seahawks -1.5 vs 49ers. Monday: Panthers at Buccaneers, Bucs -3.5, total 43.5.",
-  "NHL: partial slate only. Wild at Blackhawks 11:00 AM PT (Wallstedt, Knight unconfirmed); Canucks at Bruins 2:00 PM PT (DiPietro confirmed for Boston, Lankinen unconfirmed for Vancouver). Other games and odds not found.",
-  "NBA: today's schedule and Nov 27-28 final scores could not be retrieved, so the NBA board and season margins are left unchanged. No NBA games listed."
+  "Mon Nov 30: thin slate. The sports data tool was unavailable and ESPN and several odds pages blocked retrieval, so no real prices or injury reports were found. NBA slate, lines and Nov 28-29 finals could not be retrieved, so the NBA board and season margins are unchanged.",
+  "NHL (6 games, goalies from Daily Faceoff, all unconfirmed except MTL): Senators at Predators 10:00 AM PT (Ullmark, Saros); Hurricanes at Rangers 4:00 PM (Kochetkov, Korpisalo); Blue Jackets at Penguins 4:00 PM (Talbot, Murashov); Flyers at Maple Leafs 4:30 PM (Woll, Stolarz); Blackhawks at Jets 4:30 PM (Commesso, Skinner); Canadiens at Mammoth 6:30 PM (Fowler confirmed, Vejmelka). No NHL lines found.",
+  "NFL: Monday Night Football Panthers at Buccaneers 5:15 PM PT, Tampa Bay -3, total 43.5 (DraftKings via ESPN). Sunday Nov 29 final scores were not retrievable.",
+  "Picks are model output, not guarantees."
  ]
 }
