@@ -1,1 +1,552 @@
-{"v": 1, "asof": "2026-12-05T07:51:52-08:00", "date": "2026-12-05", "picks": [{"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Panthers", "home": "Canadiens", "pick": "Panthers", "p": 0.535, "why": "Panthers GD +11 in 29; Canadiens GD -7 in 29. Home ice included. Fowler confirmed for Montreal; Florida starter unconfirmed. Price: DraftKings (Inside The Rink, about 4 AM ET today); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 10:00 AM PT", "od": -108}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Red Wings", "home": "Bruins", "pick": "Bruins", "p": 0.655, "why": "Red Wings GD -12 in 28; Bruins GD +16 in 27. Home ice included. Gibson and Swayman confirmed. Price: DraftKings (Inside The Rink, about 4 AM ET today); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 10:00 AM PT", "od": -166}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Blue Jackets", "home": "Predators", "pick": "Predators", "p": 0.641, "why": "Blue Jackets GD -15 in 26; Predators GD +9 in 28. Home ice included. Goalies unconfirmed. Price: DraftKings (Inside The Rink, about 4 AM ET today); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 11:00 AM PT", "od": -130}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Devils", "home": "Penguins", "pick": "Devils", "p": 0.628, "why": "Devils GD +27 in 29; Penguins GD -14 in 28. Home ice included. Goalies unconfirmed; Devils without Bratt and Mantha. Price: DraftKings (Inside The Rink, about 4 AM ET today); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 12:00 PM PT", "od": -148}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Capitals", "home": "Flames", "pick": "Capitals", "p": 0.551, "why": "Capitals GD -4 in 26; Flames GD -27 in 30. Home ice included. Goalies unconfirmed. Price: DraftKings (Inside The Rink, about 4 AM ET today); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 12:30 PM PT", "od": -162}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Lightning", "home": "Senators", "pick": "Senators", "p": 0.52, "why": "Lightning GD +12 in 27; Senators GD +8 in 30. Home ice included. Goalies unconfirmed; Kucherov, Cirelli and Hagel listed day-to-day, not adjusted. Price: reported line, book not named (Bang The Book, Dec 4); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 4:00 PM PT", "od": -125}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Maple Leafs", "home": "Hurricanes", "pick": "Hurricanes", "p": 0.766, "why": "Maple Leafs GD -9 in 30; Hurricanes GD +52 in 28. Home ice included. Goalies unconfirmed. No price found. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 4:00 PM PT"}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Jets", "home": "Golden Knights", "pick": "Golden Knights", "p": 0.622, "why": "Jets GD -4 in 30; Golden Knights GD +17 in 30. Home ice included. Goalies unconfirmed. Price: Novig exchange price from Dec 4, not DraftKings; confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 4:00 PM PT", "od": -153}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Avalanche", "home": "Rangers", "pick": "Avalanche", "p": 0.607, "why": "Avalanche GD +39 in 28; Rangers GD +4 in 28. Home ice included. Goalies unconfirmed. Price: Novig exchange price from Dec 4, not DraftKings; confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 4:00 PM PT", "od": -135}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Flyers", "home": "Wild", "pick": "Wild", "p": 0.756, "why": "Flyers GD -25 in 31; Wild GD +37 in 31. Home ice included. Goalies unconfirmed. Price: DraftKings (Inside The Rink, about 4 AM ET today); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 5:00 PM PT", "od": -230}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Stars", "home": "Canucks", "pick": "Stars", "p": 0.633, "why": "Stars GD +9 in 28; Canucks GD -53 in 31. Home ice included. Goalies unconfirmed; Canucks played Friday (back-to-back) and are without Pettersson. Price: reported line, book not named (Bang The Book, Dec 4); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 7:00 PM PT", "od": -325}, {"type": "ml", "d": "2026-12-05", "sp": "NHL", "away": "Mammoth", "home": "Kings", "pick": "Kings", "p": 0.527, "why": "Mammoth GD -7 in 31; Kings GD -9 in 26. Home ice included. Goalies unconfirmed; Utah missing Sergachev and Marino. Price: reported line, book not named (Bang The Book, Dec 4); confirm. Model output from standings goal differential (shrunk), not a verified edge.", "when": "Sat 7:00 PM PT", "od": -115}, {"type": "ml", "d": "2026-12-05", "sp": "CFB", "away": "Wake Forest", "home": "Miami", "pick": "Miami", "p": 0.59, "od": -159, "when": "Sat 9:00 AM PT", "why": "Market-only row: p is the no-vig DraftKings price as of Dec 4 (Fox Sports), so no edge claimed; the line may have moved. ACC title. Spread Miami -3.5, total 57.5."}, {"type": "ml", "d": "2026-12-05", "sp": "CFB", "away": "Toledo", "home": "Buffalo", "pick": "Toledo", "p": 0.714, "od": -290, "when": "Sat 9:00 AM PT", "why": "Market-only row: p is the no-vig DraftKings price as of Dec 4 (Fox Sports), so no edge claimed; the line may have moved. MAC title (listed neutral/away order as Toledo vs. Buffalo). Spread Toledo -7.5, total 49.5."}, {"type": "ml", "d": "2026-12-05", "sp": "CFB", "away": "Texas", "home": "Georgia", "pick": "Georgia", "p": 0.745, "od": -350, "when": "Sat 1:00 PM PT", "why": "Market-only row: p is the no-vig DraftKings price as of Dec 4 (Fox Sports), so no edge claimed; the line may have moved. SEC title. Spread Georgia -7.5, total 43.5; other pages show up to -9.5."}, {"type": "ml", "d": "2026-12-05", "sp": "CFB", "away": "UCLA", "home": "Indiana", "pick": "Indiana", "p": 0.833, "od": -650, "when": "Sat 5:00 PM PT", "why": "Market-only row: p is the no-vig DraftKings price as of Dec 4 (Fox Sports), so no edge claimed; the line may have moved. Big Ten title. Spread Indiana -13.5, total 38.5."}, {"type": "ml", "d": "2026-12-05", "sp": "CFB", "away": "North Texas", "home": "UTSA", "pick": "UTSA", "p": 0.651, "od": -210, "when": "Sat 5:00 PM PT", "why": "Market-only row: p is the no-vig DraftKings price as of Dec 4 (Fox Sports), so no edge claimed; the line may have moved. American title. Spread UTSA -4.5, total 57.5; other pages show up to -7."}], "totals": [], "props": [], "nba": {"season": {"Pistons": {"m": 124, "n": 21}, "Celtics": {"m": 178, "n": 22}, "76ers": {"m": 38, "n": 24}, "Knicks": {"m": 73, "n": 22}, "Thunder": {"m": 42, "n": 22}, "Spurs": {"m": 249, "n": 24}, "Hawks": {"m": 74, "n": 22}, "Magic": {"m": -43, "n": 20}, "Bucks": {"m": -202, "n": 23}, "Wizards": {"m": -147, "n": 22}, "Bulls": {"m": -116, "n": 21}, "Raptors": {"m": 18, "n": 21}, "Timberwolves": {"m": 222, "n": 23}, "Heat": {"m": 30, "n": 21}, "Hornets": {"m": -162, "n": 20}, "Nets": {"m": -160, "n": 21}, "Pacers": {"m": -60, "n": 22}, "Pelicans": {"m": -152, "n": 23}, "Jazz": {"m": -154, "n": 23}, "Grizzlies": {"m": 161, "n": 23}, "Mavericks": {"m": -17, "n": 22}, "Rockets": {"m": 205, "n": 22}, "Warriors": {"m": -20, "n": 21}, "Lakers": {"m": 126, "n": 22}, "Suns": {"m": -27, "n": 21}, "Trail Blazers": {"m": 140, "n": 22}, "Kings": {"m": -273, "n": 21}, "Clippers": {"m": -123, "n": 21}, "Cavaliers": {"m": -3, "n": 22}, "Nuggets": {"m": -21, "n": 20}}, "games": [{"d": "2026-12-05", "a": "Celtics", "h": "Pistons", "when": "Sat 4:30 PM PT", "adjH": -5.0, "adjA": 0, "b2bH": false, "b2bA": false}, {"d": "2026-12-05", "a": "Grizzlies", "h": "Trail Blazers", "when": "Sat 7:00 PM PT", "adjH": -3.5, "adjA": -2.0, "b2bH": false, "b2bA": false}]}, "news": ["NBA Cup quarterfinals Dec 5: Pistons without Cunningham and Duren; Grizzlies without Boozer and Grant; Trail Blazers without Lillard and Sharpe, Holiday and Robert Williams questionable. Injury adjustments are approximate. Reported lines: Celtics -196 / Pistons +164 (FanDuel); Trail Blazers -172 / Grizzlies +146 (CBS, book not named).", "NHL Dec 5: 12 games. Only Fowler (Canadiens), Gibson (Red Wings) and Swayman (Bruins) were confirmed this morning. No price found for Maple Leafs at Hurricanes or for the Rangers side against Colorado.", "College football: 5 conference title games, priced at DraftKings lines from Dec 4 (market only, no edge claimed). Friday finals: Utah 34-33 over Texas Tech, Jacksonville State 20-17 over Liberty, Georgia Southern 41-17, Boise State 28-17, New Mexico 30-27.", "No NFL or MLB games today."]}
+{
+ "v": 1,
+ "asof": "2026-12-06T07:52:06-08:00",
+ "date": "2026-12-06",
+ "picks": [
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NHL",
+   "away": "Sharks",
+   "home": "Penguins",
+   "pick": "Penguins",
+   "p": 0.624,
+   "why": "Sharks GD -39 in 32; Penguins GD -14 in 28. Home ice included. Novig implied (Covers): Penguins 56%. No sportsbook price found; goalies unconfirmed. Model output from standings goal differential (shrunk), not a verified edge.",
+   "when": "Sun 12:00 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NHL",
+   "away": "Predators",
+   "home": "Blues",
+   "pick": "Blues",
+   "p": 0.522,
+   "why": "Predators GD +9 in 28; Blues GD +5 in 29. Home ice included. Novig implied (Covers): Blues 59%. No sportsbook price found; goalies unconfirmed. Model output from standings goal differential (shrunk), not a verified edge.",
+   "when": "Sun 2:00 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NHL",
+   "away": "Senators",
+   "home": "Canadiens",
+   "pick": "Senators",
+   "p": 0.522,
+   "why": "Senators GD +8 in 30; Canadiens GD -7 in 29. Home ice included. Novig implied (Covers): Canadiens 54%. No sportsbook price found; goalies unconfirmed. Model output from standings goal differential (shrunk), not a verified edge.",
+   "when": "Sun 4:00 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NHL",
+   "away": "Blackhawks",
+   "home": "Oilers",
+   "pick": "Oilers",
+   "p": 0.753,
+   "why": "Blackhawks GD -36 in 30; Oilers GD +24 in 31. Home ice included. Novig implied (Covers): Oilers 66%. No sportsbook price found; goalies unconfirmed. Bedard and Kane reported out for Chicago. Model output from standings goal differential (shrunk), not a verified edge.",
+   "when": "Sun 4:00 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NHL",
+   "away": "Sabres",
+   "home": "Kraken",
+   "pick": "Kraken",
+   "p": 0.521,
+   "why": "Sabres GD -4 in 29; Kraken GD -8 in 27. Home ice included. Novig implied (Covers): Sabres 59%. No sportsbook price found; goalies unconfirmed. Kraken missing McCann, McMann, Catton. Model output from standings goal differential (shrunk), not a verified edge.",
+   "when": "Sun"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NHL",
+   "away": "Jets",
+   "home": "Ducks",
+   "pick": "Ducks",
+   "p": 0.556,
+   "why": "Jets GD -4 in 30; Ducks GD +0 in 30. Home ice included. Novig implied (Covers): Jets 44%. No sportsbook price found; goalies unconfirmed. Dostal likely in goal for Anaheim. Model output from standings goal differential (shrunk), not a verified edge.",
+   "when": "Sun"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Lions",
+   "home": "Falcons",
+   "pick": "Lions",
+   "p": 0.685,
+   "od": -249,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Lions -249 / Falcons +205); no model edge claimed. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Jaguars",
+   "home": "Bears",
+   "pick": "Bears",
+   "p": 0.622,
+   "od": -183,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Jaguars +154 / Bears -183); no model edge claimed. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Bengals",
+   "home": "Browns",
+   "pick": "Bengals",
+   "p": 0.742,
+   "od": -339,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Bengals -339 / Browns +273); no model edge claimed. Wind gusts up to 40 mph forecast. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Commanders",
+   "home": "Titans",
+   "pick": "Commanders",
+   "p": 0.703,
+   "od": -272,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Commanders -272 / Titans +223); no model edge claimed. Titans 0-5 at home. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Packers",
+   "home": "Saints",
+   "pick": "Packers",
+   "p": 0.738,
+   "od": -331,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Packers -331 / Saints +267); no model edge claimed. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "49ers",
+   "home": "Giants",
+   "pick": "49ers",
+   "p": 0.762,
+   "od": -360,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown 49ers -360 / Giants +310); no model edge claimed. Purdy expected back; Giants safeties Holland, Banks questionable. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Chargers",
+   "home": "Buccaneers",
+   "pick": "Buccaneers",
+   "p": 0.744,
+   "od": -342,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Chargers +275 / Buccaneers -342); no model edge claimed. Confirm price on DraftKings.",
+   "when": "Sun 10:00 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Dolphins",
+   "home": "Broncos",
+   "pick": "Broncos",
+   "p": 0.896,
+   "od": -1380,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Dolphins +820 / Broncos -1380); no model edge claimed. Dolphins QB Kyle McCord. Confirm price on DraftKings.",
+   "when": "Sun 1:05 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Eagles",
+   "home": "Cardinals",
+   "pick": "Eagles",
+   "p": 0.659,
+   "od": -218,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Eagles -218 / Cardinals +182); no model edge claimed. Cardinals start Kedon Slovis (first career start). Confirm price on DraftKings.",
+   "when": "Sun 1:05 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Panthers",
+   "home": "Vikings",
+   "pick": "Vikings",
+   "p": 0.718,
+   "od": -296,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Panthers +241 / Vikings -296); no model edge claimed. Both Carolina starting tackles on injury report. Confirm price on DraftKings.",
+   "when": "Sun 1:25 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Bills",
+   "home": "Patriots",
+   "pick": "Bills",
+   "p": 0.805,
+   "od": -514,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Bills -514 / Patriots +393); no model edge claimed. Drake Maye hurt, Tommy DeVito starts for NE. Confirm price on DraftKings.",
+   "when": "Sun 1:25 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Texans",
+   "home": "Steelers",
+   "pick": "Texans",
+   "p": 0.586,
+   "od": -156,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Texans -156 / Steelers +132); no model edge claimed. Rain, 24 mph gusts forecast; Stroud vs Mason Rudolph. Confirm price on DraftKings.",
+   "when": "Sun 5:20 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Cowboys",
+   "home": "Seahawks",
+   "pick": "Seahawks",
+   "p": 0.723,
+   "od": -304,
+   "why": "Market-only: DraftKings no-vig moneyline (via CBS Sports, shown Cowboys +247 / Seahawks -304); no model edge claimed. Confirm price on DraftKings.",
+   "when": "Mon 5:15 PM PT"
+  }
+ ],
+ "totals": [
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Lions",
+   "home": "Falcons",
+   "line": 52.5,
+   "w": null,
+   "why": " DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Jaguars",
+   "home": "Bears",
+   "line": 47.5,
+   "w": null,
+   "why": " DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Bengals",
+   "home": "Browns",
+   "line": 42.5,
+   "w": 40,
+   "why": "Wind gusts up to 40 mph forecast DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Commanders",
+   "home": "Titans",
+   "line": 48.5,
+   "w": null,
+   "why": "Titans 0-5 at home DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Packers",
+   "home": "Saints",
+   "line": 44.5,
+   "w": null,
+   "why": " DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "49ers",
+   "home": "Giants",
+   "line": 47.5,
+   "w": null,
+   "why": "Purdy expected back; Giants safeties Holland, Banks questionable DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Chargers",
+   "home": "Buccaneers",
+   "line": 40.5,
+   "w": null,
+   "why": " DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Dolphins",
+   "home": "Broncos",
+   "line": 35.5,
+   "w": null,
+   "why": "Dolphins QB Kyle McCord DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Eagles",
+   "home": "Cardinals",
+   "line": 37.5,
+   "w": null,
+   "why": "Cardinals start Kedon Slovis (first career start) DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Panthers",
+   "home": "Vikings",
+   "line": 42.5,
+   "w": null,
+   "why": "Both Carolina starting tackles on injury report DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Bills",
+   "home": "Patriots",
+   "line": 42.5,
+   "w": null,
+   "why": "Drake Maye hurt, Tommy DeVito starts for NE DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Texans",
+   "home": "Steelers",
+   "line": 40.5,
+   "w": 24,
+   "why": "Rain, 24 mph gusts forecast; Stroud vs Mason Rudolph DraftKings total via CBS."
+  },
+  {
+   "d": "2026-12-06",
+   "sp": "NFL",
+   "away": "Cowboys",
+   "home": "Seahawks",
+   "line": 51.5,
+   "w": null,
+   "why": " DraftKings total via CBS."
+  }
+ ],
+ "props": [],
+ "nba": {
+  "season": {
+   "Pistons": {
+    "m": 110,
+    "n": 22
+   },
+   "Celtics": {
+    "m": 192,
+    "n": 23
+   },
+   "76ers": {
+    "m": 38,
+    "n": 24
+   },
+   "Knicks": {
+    "m": 73,
+    "n": 22
+   },
+   "Thunder": {
+    "m": 42,
+    "n": 22
+   },
+   "Spurs": {
+    "m": 249,
+    "n": 24
+   },
+   "Hawks": {
+    "m": 74,
+    "n": 22
+   },
+   "Magic": {
+    "m": -43,
+    "n": 20
+   },
+   "Bucks": {
+    "m": -202,
+    "n": 23
+   },
+   "Wizards": {
+    "m": -147,
+    "n": 22
+   },
+   "Bulls": {
+    "m": -116,
+    "n": 21
+   },
+   "Raptors": {
+    "m": 18,
+    "n": 21
+   },
+   "Timberwolves": {
+    "m": 222,
+    "n": 23
+   },
+   "Heat": {
+    "m": 30,
+    "n": 21
+   },
+   "Hornets": {
+    "m": -162,
+    "n": 20
+   },
+   "Nets": {
+    "m": -160,
+    "n": 21
+   },
+   "Pacers": {
+    "m": -60,
+    "n": 22
+   },
+   "Pelicans": {
+    "m": -152,
+    "n": 23
+   },
+   "Jazz": {
+    "m": -154,
+    "n": 23
+   },
+   "Grizzlies": {
+    "m": 175,
+    "n": 24
+   },
+   "Mavericks": {
+    "m": -17,
+    "n": 22
+   },
+   "Rockets": {
+    "m": 205,
+    "n": 22
+   },
+   "Warriors": {
+    "m": -20,
+    "n": 21
+   },
+   "Lakers": {
+    "m": 126,
+    "n": 22
+   },
+   "Suns": {
+    "m": -27,
+    "n": 21
+   },
+   "Trail Blazers": {
+    "m": 126,
+    "n": 23
+   },
+   "Kings": {
+    "m": -273,
+    "n": 21
+   },
+   "Clippers": {
+    "m": -123,
+    "n": 21
+   },
+   "Cavaliers": {
+    "m": -3,
+    "n": 22
+   },
+   "Nuggets": {
+    "m": -21,
+    "n": 20
+   }
+  },
+  "games": [
+   {
+    "d": "2026-12-06",
+    "a": "Suns",
+    "h": "Rockets",
+    "when": "Sun 12:30 PM PT",
+    "adjH": 0,
+    "adjA": 0,
+    "b2bH": false,
+    "b2bA": false
+   },
+   {
+    "d": "2026-12-06",
+    "a": "Bucks",
+    "h": "Jazz",
+    "when": "Sun 2:00 PM PT",
+    "adjH": 0,
+    "adjA": 0,
+    "b2bH": false,
+    "b2bA": false
+   },
+   {
+    "d": "2026-12-06",
+    "a": "Magic",
+    "h": "Cavaliers",
+    "when": "Sun 3:00 PM PT",
+    "adjH": 0,
+    "adjA": 0,
+    "b2bH": false,
+    "b2bA": false
+   },
+   {
+    "d": "2026-12-06",
+    "a": "Wizards",
+    "h": "Knicks",
+    "when": "Sun 3:00 PM PT",
+    "adjH": 0,
+    "adjA": 0,
+    "b2bH": false,
+    "b2bA": false
+   },
+   {
+    "d": "2026-12-06",
+    "a": "Lakers",
+    "h": "Thunder",
+    "when": "Sun 4:00 PM PT",
+    "adjH": -8,
+    "adjA": -0.5,
+    "b2bH": false,
+    "b2bA": false
+   },
+   {
+    "d": "2026-12-06",
+    "a": "Clippers",
+    "h": "Timberwolves",
+    "when": "Sun 4:00 PM PT",
+    "adjH": 0,
+    "adjA": 0,
+    "b2bH": false,
+    "b2bA": false
+   },
+   {
+    "d": "2026-12-06",
+    "a": "Kings",
+    "h": "Nuggets",
+    "when": "Sun 6:00 PM PT",
+    "adjH": 0,
+    "adjA": 0,
+    "b2bH": false,
+    "b2bA": false
+   }
+  ]
+ },
+ "news": [
+  "NBA Cup quarterfinals Dec 5 finals: Celtics 117, Pistons 103; Grizzlies 102, Trail Blazers 88 (added to season margins). Semis: Celtics-Hawks, Spurs-Grizzlies.",
+  "NBA Dec 6: 7 games. Lakers at Thunder is the only game with an injury adjustment (Thunder missing Holmgren, J. Williams, Mitchell, Wallace, Sorber, Jalen Williams, about -8 pts; Lakers missing Thybulle); the other six use 0 because no injury reports were retrieved. Reported DraftKings: Lakers ML -122, Kings +13.5, Jazz ML -133, Cavaliers ML -117.",
+  "NFL Week 13: 12 Sunday games plus Cowboys at Seahawks Monday. Probabilities are market-only (DraftKings no-vig via CBS Sports); no model edge claimed. Texans at Steelers has rain and 24 mph gusts; Bengals at Browns up to 40 mph gusts. Bills at Patriots: Maye out, DeVito starts.",
+  "NHL Dec 6: 6 games. No sportsbook prices or confirmed goalies found; probabilities are standings-based model output with Novig implied probability shown for reference. Dec 5 NHL finals not retrieved.",
+  "No MLB games. College football: no priced games today."
+ ]
+}
