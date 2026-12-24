@@ -1,1 +1,176 @@
-{"v":1,"asof":"2026-12-23T07:51:08-08:00","date":"2026-12-23","picks":[{"type":"ml","d":"2026-12-23","sp":"CFB","away":"UTSA","home":"Air Force","pick":"Air Force","p":0.67,"od":-235,"why":"Armed Forces Bowl. Air Force is a 6.5-point favorite at -235 (UTSA +190); removing the vig gives about 67%. Price is from FanDuel's bowl odds page, not verified on DraftKings. This follows the market with no model edge, so treat it as a low-confidence lean.","when":"Wed 2:30 PM PT"}],"totals":[],"props":[],"nba":{"season":{"Pistons":{"m":115,"n":29},"Celtics":{"m":270,"n":29},"76ers":{"m":-37,"n":29},"Knicks":{"m":72,"n":29},"Thunder":{"m":62,"n":29},"Spurs":{"m":313,"n":31},"Hawks":{"m":54,"n":28},"Magic":{"m":26,"n":28},"Bucks":{"m":-335,"n":31},"Wizards":{"m":-178,"n":30},"Bulls":{"m":-123,"n":29},"Raptors":{"m":3,"n":29},"Timberwolves":{"m":212,"n":30},"Heat":{"m":85,"n":29},"Hornets":{"m":-127,"n":28},"Nets":{"m":-126,"n":29},"Pacers":{"m":3,"n":29},"Pelicans":{"m":-191,"n":31},"Jazz":{"m":-198,"n":30},"Grizzlies":{"m":179,"n":31},"Mavericks":{"m":66,"n":28},"Rockets":{"m":252,"n":29},"Warriors":{"m":-11,"n":29},"Lakers":{"m":164,"n":29},"Suns":{"m":-18,"n":29},"Trail Blazers":{"m":78,"n":29},"Kings":{"m":-340,"n":28},"Clippers":{"m":-223,"n":28},"Cavaliers":{"m":-60,"n":30},"Nuggets":{"m":13,"n":27}},"games":[{"d":"2026-12-23","a":"Hornets","h":"Magic","when":"Wed 4:00 PM PT","adjH":-4,"adjA":0,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Pistons","h":"Hawks","when":"Wed 4:00 PM PT","adjH":-2,"adjA":-11,"b2bH":false,"b2bA":true},{"d":"2026-12-23","a":"Cavaliers","h":"Wizards","when":"Wed 4:00 PM PT","adjH":-2,"adjA":0,"b2bH":true,"b2bA":false},{"d":"2026-12-23","a":"Rockets","h":"76ers","when":"Wed 4:30 PM PT","adjH":-9,"adjA":-2,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Spurs","h":"Nets","when":"Wed 4:30 PM PT","adjH":0,"adjA":-3,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Trail Blazers","h":"Celtics","when":"Wed 4:30 PM PT","adjH":0,"adjA":-3,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Jazz","h":"Knicks","when":"Wed 4:30 PM PT","adjH":-4,"adjA":0,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Bulls","h":"Heat","when":"Wed 4:30 PM PT","adjH":0,"adjA":-1,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Timberwolves","h":"Bucks","when":"Wed 5:00 PM PT","adjH":-5,"adjA":-7,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Raptors","h":"Grizzlies","when":"Wed 5:00 PM PT","adjH":0,"adjA":-5,"b2bH":false,"b2bA":true},{"d":"2026-12-23","a":"Thunder","h":"Pelicans","when":"Wed 5:00 PM PT","adjH":0,"adjA":-9,"b2bH":false,"b2bA":true},{"d":"2026-12-23","a":"Pacers","h":"Suns","when":"Wed 6:00 PM PT","adjH":-1,"adjA":0,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Nuggets","h":"Lakers","when":"Wed 7:00 PM PT","adjH":0,"adjA":0,"b2bH":false,"b2bA":false},{"d":"2026-12-23","a":"Mavericks","h":"Kings","when":"Wed 7:00 PM PT","adjH":-3,"adjA":-6,"b2bH":false,"b2bA":true},{"d":"2026-12-23","a":"Warriors","h":"Clippers","when":"Wed 7:30 PM PT","adjH":0,"adjA":-6,"b2bH":false,"b2bA":true}]},"news":["Today (Wed Dec 23): 15 NBA games, 4 bowl games (New Orleans, Armed Forces, Poinsettia, Frisco). No NHL (Christmas break), no NFL, no MLB.","Tuesday NHL: Ducks 3 Golden Knights 1, Blue Jackets 4 Canadiens 3 (OT), Stars 5 Flames 2, Red Wings 6 Maple Leafs 3, Kings 9 Wild 3, Jets 3 Predators 2 (SO), Islanders 5 Bruins 2, Rangers 3 Devils 2, Sabres 4 Penguins 3, Sharks 5 Kraken 2, Blues 2 Lightning 1 (SO). NHL picks went 3-8.","Tuesday NBA: Wizards 109 Raptors 102, Pistons 127 Thunder 117, Mavericks 128 Warriors 118.","Only one pick today (Air Force moneyline in the Armed Forces Bowl). New Orleans and Poinsettia are near coin flips and the Frisco Bowl moneyline differs between FanDuel tables, so no picks there.","NBA injuries are from news reports and the adjustments are my estimates: Cunningham out for the Pistons, Edwards out for the Timberwolves, LeBron and Embiid out for the 76ers, Thunder short-handed again (Holmgren, Wallace, J. Williams, Mitchell out). Six teams are on the second night of a back-to-back (Pistons, Thunder, Raptors, Mavericks, Warriors, Wizards). Check again before tip.","Bowl prices come from FanDuel's page, not DraftKings. NBA games are priced by the app itself."]}
+{
+ "v": 1,
+ "asof": "2026-12-24T07:50:59-08:00",
+ "date": "2026-12-24",
+ "picks": [
+  {
+   "type": "ml",
+   "d": "2026-12-24",
+   "sp": "NFL",
+   "away": "Texans",
+   "home": "Eagles",
+   "pick": "Texans",
+   "p": 0.753,
+   "od": -365,
+   "why": "Thursday night, Christmas Eve. Texans -8.5 (DraftKings ML -365 / Eagles +292, total 37.5, per an SI odds post; other books show Texans -7, ML -294 to -370, so verify the price). No-vig market about 75.5% Texans. Eagles are down to Tanner McKee at QB (Hurts on IR, Milton out with an ankle) and had Barkley and Jalen Carter listed DNP (neck) early in the week; Texans are 5-9 and 4-10 ATS themselves. Model follows the market (5% weight), so no real edge and at -365 the price is negative EV. Low-confidence lean.",
+   "when": "Thu 5:15 PM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-24",
+   "sp": "CFB",
+   "away": "Wyoming",
+   "home": "Tulane",
+   "pick": "Tulane",
+   "p": 0.476,
+   "od": 111,
+   "why": "Isleta New Mexico Bowl (neutral site, Albuquerque). Line moved toward Tulane: Wyoming opened -2.5 and is now about -1 to -1.5 at Circa/most books. Price +111 is from BetMGM via Oddspedia, not DraftKings, and varies by book (+105 to +162). Wyoming has about 15 portal entrants plus OL/RB/DE absences; Tulane lost its early-season QB Semonza to the portal but VSiN rates Tulane healthier after transfers, injuries and opt-outs and likes its run game. Market no-vig about 47.4% Tulane; model 52%, blended p 47.6%. Coin-flip, roughly break-even at +111.",
+   "when": "Thu 11:30 AM PT"
+  },
+  {
+   "type": "ml",
+   "d": "2026-12-24",
+   "sp": "CFB",
+   "away": "San Diego State",
+   "home": "UNLV",
+   "pick": "UNLV",
+   "p": 0.545,
+   "od": -130,
+   "why": "Sheraton Hawaii Bowl. UNLV -2.5, ML -130 / SDSU +110 (BetMGM via Oddspedia, not DraftKings, unverified). SDSU says it will be without WRs Hawkins and Napier, TE Ford and LG Ellis; UNLV scores 26.2 and allows 23.7 vs SDSU 24.7 and 30.0. Market no-vig about 54.3%, model 58%. Follows the market, slightly negative EV at -130. Low-confidence lean.",
+   "when": "Thu 4:00 PM PT"
+  }
+ ],
+ "totals": [],
+ "props": [],
+ "nba": {
+  "season": {
+   "Pistons": {
+    "m": 88,
+    "n": 30
+   },
+   "Celtics": {
+    "m": 273,
+    "n": 30
+   },
+   "76ers": {
+    "m": -64,
+    "n": 30
+   },
+   "Knicks": {
+    "m": 59,
+    "n": 30
+   },
+   "Thunder": {
+    "m": 72,
+    "n": 30
+   },
+   "Spurs": {
+    "m": 317,
+    "n": 32
+   },
+   "Hawks": {
+    "m": 81,
+    "n": 29
+   },
+   "Magic": {
+    "m": 11,
+    "n": 29
+   },
+   "Bucks": {
+    "m": -343,
+    "n": 32
+   },
+   "Wizards": {
+    "m": -191,
+    "n": 31
+   },
+   "Bulls": {
+    "m": -90,
+    "n": 30
+   },
+   "Raptors": {
+    "m": -34,
+    "n": 30
+   },
+   "Timberwolves": {
+    "m": 220,
+    "n": 31
+   },
+   "Heat": {
+    "m": 52,
+    "n": 30
+   },
+   "Hornets": {
+    "m": -112,
+    "n": 29
+   },
+   "Nets": {
+    "m": -130,
+    "n": 30
+   },
+   "Pacers": {
+    "m": 32,
+    "n": 30
+   },
+   "Pelicans": {
+    "m": -201,
+    "n": 32
+   },
+   "Jazz": {
+    "m": -185,
+    "n": 31
+   },
+   "Grizzlies": {
+    "m": 216,
+    "n": 32
+   },
+   "Mavericks": {
+    "m": 72,
+    "n": 29
+   },
+   "Rockets": {
+    "m": 279,
+    "n": 30
+   },
+   "Warriors": {
+    "m": -16,
+    "n": 30
+   },
+   "Lakers": {
+    "m": 142,
+    "n": 30
+   },
+   "Suns": {
+    "m": -47,
+    "n": 30
+   },
+   "Trail Blazers": {
+    "m": 75,
+    "n": 30
+   },
+   "Kings": {
+    "m": -346,
+    "n": 29
+   },
+   "Clippers": {
+    "m": -218,
+    "n": 29
+   },
+   "Cavaliers": {
+    "m": -47,
+    "n": 31
+   },
+   "Nuggets": {
+    "m": 35,
+    "n": 28
+   }
+  },
+  "games": []
+ },
+ "news": [
+  "Today (Thu Dec 24, Christmas Eve): Texans at Eagles (TNF, 5:15 PM PT) and two bowls (New Mexico Bowl 11:30 AM PT, Hawaii Bowl 4 PM PT). No NBA, NHL or MLB. NBA returns Christmas Day with 5 games, NHL on Dec 26.",
+  "Wednesday NBA finals: Pistons 102 Hawks 129, Hornets 129 Magic 114, Cavaliers 125 Wizards 112, Trail Blazers 104 Celtics 107 (OT), Spurs 94 Nets 90, Bulls 143 Heat 110, Jazz 127 Knicks 114, Rockets 124 76ers 97, Raptors 104 Grizzlies 141, Timberwolves 104 Bucks 96, Thunder 108 Pelicans 98, Pacers 111 Suns 82, Nuggets 132 Lakers 110, Mavericks 117 Kings 111, Warriors 109 Clippers 114. Team margins in nba.season updated.",
+  "Armed Forces Bowl (UTSA at Air Force) result was not retrievable this run, so that pick is ungraded here.",
+  "Prices for the bowls are BetMGM-via-Oddspedia, the NFL price is DraftKings per an SI post; none verified at the book. NFL props skipped (no verified recent averages)."
+ ]
+}
