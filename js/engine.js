@@ -32,9 +32,9 @@
   /* ---------- settings ---------- */
   E.DEF = {
     unit: 5, start: 190, lossLimit: 50, betCap: 0, cool: 0,
-    mw: { NFL: .05, CFB: .10, NBA: .35, NHL: .35, MLB: .25, NCAAB: .15 },
+    mw: { NFL: .05, CFB: .10, NBA: .18, NHL: .18, MLB: .25, NCAAB: .15 },
     gap: .10, minp: .30, t1: .02, t2: .05, t3: .09, ucap: 1.5, pcap: 1, tcap: .5,
-    shr: .15, wthr: 15, weff: 1.4, tsd: 13.3, mkt: .5, nbaEarly: 10, nbaCap: .5
+    shr: .15, wthr: 15, weff: 1.4, tsd: 13.3, mkt: .5, nbaEarly: 10, nbaCap: .5, estCap: .5, ver: 2
   };
   E.units = function (ev, S, cap) {
     var u = ev < S.t1 ? 0 : ev < S.t2 ? .5 : ev < S.t3 ? 1 : ev < S.t3 * 1.6 ? 1.5 : 2;
@@ -102,6 +102,7 @@
     var u = pu < S.minp ? 0 : E.units(ev, S, S.ucap);
     var capped = false;
     if (u > 0 && Math.abs(row.p - pm) > S.gap) { u = Math.min(u, .5); capped = true; }
+    if (src === "estimated" && u > 0) { u = Math.min(u, S.estCap != null ? S.estCap : .5); capped = true; }
     var early = false;
     if (row.sp === "NBA" && ctx.nbaGames) {
       var n = Math.min(ctx.nbaGames(row.away), ctx.nbaGames(row.home));

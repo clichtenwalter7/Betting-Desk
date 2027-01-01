@@ -20,6 +20,9 @@ var S = (function () {
   var s = JSON.parse(JSON.stringify(E.DEF)), saved = store.get("settings", {});
   for (var k in saved) { if (k === "mw") { for (var m in saved.mw) s.mw[m] = saved.mw[m]; } else if (k in s) s[k] = saved[k]; }
   if (saved.theme) s.theme = saved.theme;
+  /* v2: the NBA and NHL model weight default dropped from 35% to 18% (the model was not beating the market); move phones still on the old default */
+  if ((saved.ver || 1) < 2) { ["NBA", "NHL"].forEach(function (k) { if (saved.mw && saved.mw[k] === .35) s.mw[k] = E.DEF.mw[k]; }); }
+  s.ver = 2;
   return s;
 })();
 var saveS = function () { store.set("settings", S); applyTheme(); };

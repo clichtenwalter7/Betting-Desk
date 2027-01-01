@@ -1,4 +1,4 @@
-var APPV = "bd-v6";
+var APPV = "bd-v7";
 /* Start-up, data refresh loop and service worker. */
 function loadSlate() {
   var get = function (u) { return fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }); };
@@ -60,7 +60,7 @@ function refreshLive(force) {
     buildPicks();
     return autoSettle();
   }).then(function () {
-    trackClose(); N.scan();
+    trackClose(); N.scan(); gradeBackfill().then(function (n) { if (n) rerender(); });
     var sig = stateSig();
     if (sig !== UI.sig) { UI.sig = sig; if (UI.tab !== "tools") rerender(); if (UI.sheet && UI.sheet.type === "game") paintGame(); }
     else { var st = X.status, chip = $("feedchip"); chip.className = "chip" + (st.ok === false ? " ls" : st.ok ? "" : " nt"); chip.textContent = st.ok === false ? "Offline" : st.ok ? "Live" : "Connecting"; }

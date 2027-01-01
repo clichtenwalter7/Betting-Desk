@@ -105,6 +105,33 @@ function logPicks() {
   });
   if (changed) savePlog();
 }
+/* grade logged picks from past days that the app never saw finish (it was closed, or the slate moved on) */
+var gradeTries = {};
+function gradeBackfill() {
+  var t = today(), groups = {};
+  Object.keys(PLOG).forEach(function (k) {
+    var r = PLOG[k];
+    if (r.res || !r.eid || !r.d || r.d >= t || (r.gt || 0) >= 4) return;
+    (groups[r.sp + "|" + r.d] = groups[r.sp + "|" + r.d] || []).push(k);
+  });
+  var keys = Object.keys(groups).filter(function (g) { return !gradeTries[g]; }).slice(0, 12);
+  if (!keys.length) return Promise.resolve(0);
+  return Promise.all(keys.map(function (g) {
+    gradeTries[g] = 1; var sp = g.split("|")[0], d = g.split("|")[1];
+    return X.loadDay(sp, d, { ttl: 3600000 }).catch(function () { return null; }).then(function (gs) {
+      if (gs == null) { delete gradeTries[g]; return; }
+      groups[g].forEach(function (k) {
+        var r = PLOG[k], gm = X.index[String(r.eid)];
+        if (!gm || gm.state !== "post") { r.gt = (r.gt || 0) + 1; return; }
+        var side = E.sameTeam(r.pick, gm.h) ? "h" : E.sameTeam(r.pick, gm.a) ? "a" : null;
+        if (!side) { r.gt = 9; return; }
+        var m = side === "h" ? gm.h.score - gm.a.score : gm.a.score - gm.h.score;
+        r.res = m === 0 ? "p" : m > 0 ? "w" : "l";
+      });
+    });
+  })).then(function () { savePlog(); return keys.length; });
+}
+
 function modelRecord() {
   var by = {}, all = { w: 0, l: 0, n: 0, p: 0, units: 0, staked: 0, ps: 0 };
   Object.keys(PLOG).forEach(function (k) {
